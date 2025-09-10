@@ -1,0 +1,23 @@
+[project]
+name = "package-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "salmanbhatti87", email = "114308008+salmanbhatti87@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "google-generativeai",
+    "python-dotenv"
+]
+
+[tool.uv]
+src-layout = true
+
+[project.scripts]
+package-agent = "package_agent.main:main"
+
+[build-system]
+requires = ["uv_build>=0.8.15,<0.9.0"]
+build-backend = "uv_build"
